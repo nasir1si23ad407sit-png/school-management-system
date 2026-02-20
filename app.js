@@ -5,7 +5,7 @@
  */
 
 // Use environment variable or fallback to localhost for development
-const API_BASE = import.meta.env.VITE_API_BASE || 'http://localhost:8000';
+const API_BASE = import.meta.env.VITE_API_BASE || 'https://school-management-system-production-5496.up.railway.app';
 
 // View Types
 const ViewType = {
